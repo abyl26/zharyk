@@ -1,0 +1,44 @@
+# Обновляет график и публикует сайт на GitHub Pages каждые 3 часа (бесплатно для открытого репозитория).
+name: Обновить сайт
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Тесты
+        run: python -m unittest discover -s tests -t .
+      - name: Скачать график АЖК
+        # если сайт АЖК недоступен, публикуем последний график из репозитория
+        run: python build_site.py || echo "::warning::График не обновлён, остаётся прежний"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

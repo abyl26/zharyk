@@ -1,0 +1,79 @@
+:root {
+  --paper: #F2F4F7;
+  --ink: #18212E;
+  --muted: #5A6676;
+  --line: #D5DBE3;
+  --lit: #FFD166;
+  --dark: #263345;
+  --focus: #2F6FDB;
+  font-family: "Golos Text", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.5; }
+main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+
+.brand { display: flex; align-items: center; gap: .5rem; font-weight: 700; font-size: 1.05rem; margin: 0 0 2.5rem; }
+.lamp { width: .9rem; height: 1.1rem; border-radius: .2rem; background: var(--lit); box-shadow: 0 0 .9rem var(--lit); }
+
+h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.08; letter-spacing: -.02em; font-weight: 700; margin: 0 0 .75rem; }
+.lead { color: var(--muted); margin: 0 0 2rem; font-size: 1.1rem; }
+
+label { display: block; font-weight: 500; margin-bottom: .4rem; }
+.field { display: flex; gap: .5rem; }
+input {
+  flex: 1; min-width: 0; font: inherit; font-size: 1.15rem; padding: .85rem 1rem;
+  border: 2px solid var(--ink); border-radius: .6rem; background: #fff; color: var(--ink);
+}
+button {
+  font: inherit; font-weight: 700; font-size: 1.05rem; padding: .85rem 1.2rem; border: 0;
+  border-radius: .6rem; background: var(--ink); color: #fff; cursor: pointer;
+}
+input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--focus); outline-offset: 2px;
+}
+
+/* Неделя как ряд окон: тёмное окно — день с отключением */
+#result { margin-top: 2.5rem; }
+#result:empty { display: none; }
+.verdict { font-size: 1.35rem; font-weight: 700; line-height: 1.25; margin: 0 0 1.25rem; }
+.windows { display: grid; grid-template-columns: repeat(7, 1fr); gap: .45rem; margin: 0 0 2rem; padding: 0; list-style: none; }
+.windows li { text-align: center; font-size: .8rem; color: var(--muted); }
+.win {
+  display: block; aspect-ratio: 3 / 4; border-radius: .35rem; margin-bottom: .35rem;
+  background: var(--lit); border: 3px solid var(--ink);
+  background-image: linear-gradient(var(--ink), var(--ink)), linear-gradient(var(--ink), var(--ink));
+  background-size: 3px 100%, 100% 3px; background-position: center; background-repeat: no-repeat;
+}
+.win.off { background-color: var(--dark); }
+.win.past { opacity: .35; }
+.windows .off + span { color: var(--ink); font-weight: 700; }
+
+.day h3 { font-size: 1.05rem; margin: 1.75rem 0 .5rem; }
+.item { padding: .75rem 0; border-top: 1px solid var(--line); }
+.item .time { font-weight: 700; }
+.item .unit { color: var(--muted); font-size: .9rem; }
+.item p { margin: .2rem 0 0; }
+mark { background: var(--lit); color: inherit; border-radius: .15rem; padding: 0 .1rem; }
+
+.empty { color: var(--muted); }
+
+#all { margin-top: 4rem; }
+h2 { font-size: 1.4rem; margin: 0 0 .75rem; }
+details { border-top: 1px solid var(--line); }
+details:last-child { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: .9rem 0; font-weight: 500; display: flex; justify-content: space-between; }
+summary .count { color: var(--muted); font-weight: 400; }
+details .item:first-of-type { border-top: 0; }
+
+footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+footer a { color: var(--ink); }
+
+@media (max-width: 26rem) {
+  .field { flex-direction: column; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .win.off { transition: background-color .4s ease; }
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Жарық — когда отключат свет на моей улице (Алматы)</title>
+<meta name="description" content="Плановые отключения света в Алматы по вашей улице. Данные из графика АО «Алатау Жарық Компаниясы».">
+<meta name="theme-color" content="#18212E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand"><span class="lamp" aria-hidden="true"></span>Жарық</p>
+    <h1>Когда отключат свет на&nbsp;моей улице?</h1>
+    <p class="lead">Плановые отключения в Алматы на эту и следующую неделю.</p>
+    <form id="search" role="search">
+      <label for="q">Улица или микрорайон</label>
+      <div class="field">
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Например: Абая или Айгерим-1" enterkeyhint="search">
+        <button type="submit">Проверить</button>
+      </div>
+    </form>
+  </header>
+
+  <section id="result" aria-live="polite"></section>
+
+  <section id="all">
+    <h2>Все плановые отключения</h2>
+    <div id="days"></div>
+  </section>
+
+  <footer>
+    <p>Данные: <a id="src" href="https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics" rel="noopener">график АО «Алатау Жарық Компаниясы»</a>. Обновлено <span id="updated">—</span>.</p>
+    <p>Работы могут перенести или провести без отключения. Номер дома не проверяем: если ваша улица в списке, посмотрите полный текст строки.</p>
+    <p>Аварии и вопросы: контакт-центр АЖК <a href="tel:+77273569999">356-99-99</a>.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
