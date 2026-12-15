@@ -27,6 +27,18 @@ class SiteMatchesBot(unittest.TestCase):
         self.assertEqual(json.loads(out), [query_stems(q) for q in QUERIES])
 
 
+class PageTest(unittest.TestCase):
+    def test_days_rendered_as_text(self):
+        from build_site import fill, render_days
+        html = render_days(WEEK)
+        self.assertEqual(html.count("<details>"), 5)
+        self.assertIn("Понедельник, 14 декабря", html)
+        self.assertIn("Сатпаева", html)
+        self.assertIn("&quot;КИМЭП&quot;", html)  # кавычки экранированы
+        page = fill("a<!--DAYS-->old<!--/DAYS-->b", "DAYS", "new")
+        self.assertEqual(page, "a<!--DAYS-->new<!--/DAYS-->b")
+
+
 class BuildTest(unittest.TestCase):
     def test_data_has_stems(self):
         data = build(WEEK, datetime(2026, 12, 14, 9, 0, tzinfo=ALMATY))

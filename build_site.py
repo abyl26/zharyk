@@ -7,15 +7,56 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from datetime import datetime
+from html import escape
 from pathlib import Path
 
 from zharyk import azhk
 from zharyk.match import _stem, words
-from zharyk.notify import ALMATY
+from zharyk.notify import ALMATY, MONTHS
 
-OUT = Path(__file__).parent / "site" / "data.json"
+SITE = Path(__file__).parent / "site"
+OUT = SITE / "data.json"
+URL = "https://abyl26.github.io/zharyk/"
+WEEKDAYS = ["Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота", "Воскресенье"]
+
+
+def render_days(outages: list[azhk.Outage]) -> str:
+    """График обычным HTML внутри страницы — чтобы поисковики видели названия улиц без скрипта."""
+    by_day: dict = {}
+    for o in sorted(outages, key=lambda o: (o.day, o.time)):
+        by_day.setdefault(o.day, []).append(o)
+    parts = []
+    for day, items in by_day.items():
+        title = f"{WEEKDAYS[day.weekday()]}, {day.day} {MONTHS[day.month - 1]}"
+        rows = "".join(
+            f'<div class="item"><span class="time">{escape(o.time.replace("-", "–"))}</span> '
+            f'<span class="unit">{escape(o.unit)}</span><p>{escape(o.place)}</p></div>'
+            for o in items)
+        parts.append(f'<details><summary>{title}<span class="count">{len(items)}</span></summary>{rows}</details>')
+    return "".join(parts) or '<p class="empty">В опубликованном графике нет плановых отключений.</p>'
+
+
+def fill(html: str, name: str, content: str) -> str:
+    return re.sub(rf"<!--{name}-->.*?<!--/{name}-->", lambda _: f"<!--{name}-->{content}<!--/{name}-->",
+                  html, count=1, flags=re.S)
+
+
+def write_pages(outages: list[azhk.Outage], now: datetime) -> None:
+    page = SITE / "index.html"
+    html = page.read_text(encoding="utf-8")
+    html = fill(html, "DAYS", render_days(outages))
+    html = fill(html, "UPDATED", f"{now.day} {MONTHS[now.month - 1]} в {now:%H:%M}")
+    page.write_text(html, encoding="utf-8")
+    (SITE / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        f"<url><loc>{URL}</loc><lastmod>{now.date().isoformat()}</lastmod><changefreq>daily</changefreq></url>"
+        "</urlset>\n", encoding="utf-8")
+    # robots.txt не делаем: Google читает его только в корне домена (abyl26.github.io),
+    # поэтому sitemap передаётся вручную в Google Search Console.
 
 
 def build(outages: list[azhk.Outage], now: datetime) -> dict:
@@ -43,7 +84,8 @@ def main() -> None:
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(build(outages, now), ensure_ascii=False, separators=(",", ":")),
                    encoding="utf-8")
-    print(f"site/data.json: {len(outages)} отключений")
+    write_pages(outages, now)
+    print(f"site/data.json и index.html: {len(outages)} отключений")
 
 
 if __name__ == "__main__":
