@@ -60,12 +60,6 @@ button[type="submit"] {
 button[type="submit"]:hover { filter: brightness(1.05); }
 input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
 .hint { font-size: 16px; color: var(--muted); margin: 12px 0 0; }
-.bot { margin-top: 22px; padding-top: 20px; border-top: 1.5px solid var(--line); }
-.bot p { margin: 0 0 12px; font-size: 17px; }
-.go {
-  display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700;
-  font-size: 18px; padding: 13px 20px; border-radius: 14px;
-}
 
 /* Ответ: карточка с вердиктом и неделей окнами. Тёмное окно — день без света. */
 #result:empty::before {
