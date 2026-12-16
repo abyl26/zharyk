@@ -44,9 +44,19 @@ def fill(html: str, name: str, content: str) -> str:
                   html, count=1, flags=re.S)
 
 
+def bust(html: str) -> str:
+    """Метка версии у app.js и style.css: после обновления браузер не возьмёт старый файл из кэша."""
+    import hashlib
+
+    def ver(m):
+        name = m.group(2)
+        return f'{m.group(1)}="{name}?v={hashlib.sha1((SITE / name).read_bytes()).hexdigest()[:8]}"'
+    return re.sub(r'(src|href)="(app\.js|style\.css)(?:\?v=\w+)?"', ver, html)
+
+
 def write_pages(outages: list[azhk.Outage], now: datetime) -> None:
     page = SITE / "index.html"
-    html = page.read_text(encoding="utf-8")
+    html = bust(page.read_text(encoding="utf-8"))
     html = fill(html, "DAYS", render_days(outages))
     html = fill(html, "UPDATED", f"{now.day} {MONTHS[now.month - 1]} в {now:%H:%M}")
     page.write_text(html, encoding="utf-8")

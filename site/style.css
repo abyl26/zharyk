@@ -1,79 +1,141 @@
+/* Та же система, что у «Арзан»: шрифт Onest, светлая бумага, белые карточки,
+   жёлтый «сигнал» и зелёный для хорошего ответа. Своё у «Жарық» — неделя окнами. */
 :root {
-  --paper: #F2F4F7;
-  --ink: #18212E;
-  --muted: #5A6676;
-  --line: #D5DBE3;
-  --lit: #FFD166;
-  --dark: #263345;
-  --focus: #2F6FDB;
-  font-family: "Golos Text", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --paper: #F4F6F1;
+  --card: #FFFFFF;
+  --ink: #1E2A28;
+  --muted: #56635F;
+  --line: #D5DBD3;
+  --signal: #E8B10C;
+  --lit: #FFD666;
+  --dark: #2B3836;
+  --win: #1E7A55;
+  font-family: "Onest", system-ui, sans-serif;
+  font-size: 18px;
   color: var(--ink);
   background: var(--paper);
 }
+
 * { box-sizing: border-box; }
 body { margin: 0; line-height: 1.5; }
-main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+main { max-width: 1200px; margin: 0 auto; padding: 22px 28px 72px; }
+a { color: var(--ink); }
 
-.brand { display: flex; align-items: center; gap: .5rem; font-weight: 700; font-size: 1.05rem; margin: 0 0 2.5rem; }
-.lamp { width: .9rem; height: 1.1rem; border-radius: .2rem; background: var(--lit); box-shadow: 0 0 .9rem var(--lit); }
+/* Шапка: знак + название, справа языки и подпись автора (как у «Арзан»). */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 44px; }
+.logo { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; font-size: 32px; letter-spacing: -0.03em; text-decoration: none; }
+.logo svg { width: 30px; height: 30px; fill: var(--signal); }
+.logo svg .off { fill: var(--dark); }
+.right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.lang { display: flex; background: var(--card); border-radius: 999px; padding: 4px; box-shadow: 0 0 0 1.5px var(--line) inset; }
+.lang button {
+  font: inherit; font-size: 16px; font-weight: 700; border: 0; background: none; color: var(--muted);
+  padding: 7px 14px; border-radius: 999px; cursor: pointer;
+}
+.lang button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.lang button:focus-visible { outline: 3px solid var(--signal); outline-offset: 1px; }
+.by { font-size: 16px; font-weight: 700; color: var(--muted); }
 
-h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.08; letter-spacing: -.02em; font-weight: 700; margin: 0 0 .75rem; }
-.lead { color: var(--muted); margin: 0 0 2rem; font-size: 1.1rem; }
+h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1.04; font-weight: 800; margin: 0 0 18px; letter-spacing: -0.03em; max-width: 16em; }
+.lead { font-size: 21px; line-height: 1.5; color: var(--muted); margin: 0 0 36px; max-width: 40em; }
 
-label { display: block; font-weight: 500; margin-bottom: .4rem; }
-.field { display: flex; gap: .5rem; }
+/* Две колонки на компьютере: слева поиск, справа ответ. */
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.card { background: var(--card); border-radius: 22px; padding: 26px; }
+label { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 21px; margin-bottom: 14px; }
+label b {
+  display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--ink); color: #fff; font-size: 17px;
+}
+.field { display: flex; gap: 10px; }
 input {
-  flex: 1; min-width: 0; font: inherit; font-size: 1.15rem; padding: .85rem 1rem;
-  border: 2px solid var(--ink); border-radius: .6rem; background: #fff; color: var(--ink);
+  flex: 1; min-width: 0; font: inherit; font-size: 20px; padding: 14px 16px;
+  border: 2px solid var(--line); border-radius: 14px; background: var(--paper); color: var(--ink);
 }
-button {
-  font: inherit; font-weight: 700; font-size: 1.05rem; padding: .85rem 1.2rem; border: 0;
-  border-radius: .6rem; background: var(--ink); color: #fff; cursor: pointer;
+input:focus { border-color: var(--ink); background: #fff; outline: none; }
+button[type="submit"] {
+  font: inherit; font-weight: 700; font-size: 19px; padding: 14px 22px; border: 0;
+  border-radius: 14px; background: var(--signal); color: var(--ink); cursor: pointer;
 }
-input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible {
-  outline: 3px solid var(--focus); outline-offset: 2px;
+button[type="submit"]:hover { filter: brightness(1.05); }
+input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+.hint { font-size: 16px; color: var(--muted); margin: 12px 0 0; }
+.bot { margin-top: 22px; padding-top: 20px; border-top: 1.5px solid var(--line); }
+.bot p { margin: 0 0 12px; font-size: 17px; }
+.go {
+  display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700;
+  font-size: 18px; padding: 13px 20px; border-radius: 14px;
 }
 
-/* Неделя как ряд окон: тёмное окно — день с отключением */
-#result { margin-top: 2.5rem; }
-#result:empty { display: none; }
-.verdict { font-size: 1.35rem; font-weight: 700; line-height: 1.25; margin: 0 0 1.25rem; }
-.windows { display: grid; grid-template-columns: repeat(7, 1fr); gap: .45rem; margin: 0 0 2rem; padding: 0; list-style: none; }
-.windows li { text-align: center; font-size: .8rem; color: var(--muted); }
+/* Ответ: карточка с вердиктом и неделей окнами. Тёмное окно — день без света. */
+#result:empty::before {
+  content: attr(data-empty); display: block; font-size: 20px; color: var(--muted);
+  background: var(--card); border-radius: 22px; padding: 26px;
+}
+.answer { background: var(--card); border-radius: 22px; padding: 26px; border-top: 7px solid var(--win); }
+.answer.off { border-top-color: var(--dark); }
+.verdict { font-size: 26px; font-weight: 800; line-height: 1.2; margin: 0 0 20px; letter-spacing: -0.01em; }
+.answer.ok .verdict { color: var(--win); }
+.windows { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin: 0 0 8px; padding: 0; list-style: none; }
+.windows li { text-align: center; font-size: 14px; color: var(--muted); font-weight: 600; }
 .win {
-  display: block; aspect-ratio: 3 / 4; border-radius: .35rem; margin-bottom: .35rem;
+  display: block; aspect-ratio: 3 / 4; border-radius: 6px; margin-bottom: 6px;
   background: var(--lit); border: 3px solid var(--ink);
   background-image: linear-gradient(var(--ink), var(--ink)), linear-gradient(var(--ink), var(--ink));
   background-size: 3px 100%, 100% 3px; background-position: center; background-repeat: no-repeat;
 }
 .win.off { background-color: var(--dark); }
-.win.past { opacity: .35; }
-.windows .off + span { color: var(--ink); font-weight: 700; }
+.windows .off + span { color: var(--ink); font-weight: 800; }
+.legend { font-size: 15px; color: var(--muted); margin: 0 0 6px; }
 
-.day h3 { font-size: 1.05rem; margin: 1.75rem 0 .5rem; }
-.item { padding: .75rem 0; border-top: 1px solid var(--line); }
-.item .time { font-weight: 700; }
-.item .unit { color: var(--muted); font-size: .9rem; }
-.item p { margin: .2rem 0 0; }
-mark { background: var(--lit); color: inherit; border-radius: .15rem; padding: 0 .1rem; }
+.day h3 { font-size: 19px; margin: 22px 0 4px; }
+.item { padding: 12px 0; border-top: 1.5px solid var(--line); }
+.item .time { font-weight: 800; }
+.item .unit { color: var(--muted); font-size: 15px; margin-left: 6px; }
+.item p { margin: 4px 0 0; font-size: 17px; overflow-wrap: anywhere; }
+mark { background: var(--lit); color: inherit; border-radius: 3px; padding: 0 2px; }
+.empty { font-size: 20px; line-height: 1.5; background: var(--card); border-radius: 22px; padding: 24px; margin: 0; }
 
-.empty { color: var(--muted); }
+/* Все отключения: дни — раскрывающиеся карточки. */
+#all { margin-top: 56px; }
+h2 { font-size: 32px; letter-spacing: -0.02em; margin: 0 0 6px; }
+#days { margin-top: 20px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+details { background: var(--card); border-radius: 18px; padding: 0 22px; }
+summary {
+  cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 20px;
+  display: flex; justify-content: space-between; align-items: center; list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 26px; font-weight: 600; color: var(--muted); margin-left: 14px; }
+details[open] summary::after { content: "–"; }
+summary .count {
+  margin-left: auto; background: var(--paper); border-radius: 999px; padding: 3px 12px;
+  font-size: 16px; font-weight: 700; color: var(--muted);
+}
+details .item:last-child { padding-bottom: 18px; }
 
-#all { margin-top: 4rem; }
-h2 { font-size: 1.4rem; margin: 0 0 .75rem; }
-details { border-top: 1px solid var(--line); }
-details:last-child { border-bottom: 1px solid var(--line); }
-summary { cursor: pointer; padding: .9rem 0; font-weight: 500; display: flex; justify-content: space-between; }
-summary .count { color: var(--muted); font-weight: 400; }
-details .item:first-of-type { border-top: 0; }
+footer { margin-top: 56px; font-size: 16px; color: var(--muted); line-height: 1.55; max-width: 52em; }
+footer .made { margin-top: 20px; font-size: 19px; color: var(--ink); font-weight: 700; }
+footer .family { font-size: 17px; }
 
-footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
-footer a { color: var(--ink); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-@media (max-width: 26rem) {
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  main { padding: 16px 16px 56px; }
+  .top { margin-bottom: 28px; }
+  .logo { font-size: 28px; }
+  .lead { font-size: 18px; }
+  .card, .answer { padding: 20px; }
   .field { flex-direction: column; }
+  .verdict { font-size: 22px; }
+  .windows { gap: 5px; }
+  .windows li { font-size: 12px; }
+  details { padding: 0 16px; }
+  summary { font-size: 18px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .win.off { transition: background-color .4s ease; }
 }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
