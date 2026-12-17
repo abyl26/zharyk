@@ -1,0 +1,2854 @@
+{
+ "аб": {
+  "first": "2026-12-14",
+  "forms": {
+   "Абая": 9
+  },
+  "kind": "street",
+  "kinds": {
+   "avenue": 4,
+   "street": 5
+  },
+  "last": "2026-12-19",
+  "name": "Абая",
+  "slug": "abaya"
+ },
+ "абайск дач": {
+  "first": "2026-12-18",
+  "forms": {
+   "Абайские дачи": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Абайские дачи",
+  "slug": "abayskie-dachi"
+ },
+ "абдикалыков": {
+  "first": "2026-12-17",
+  "forms": {
+   "Абдикалыков": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Абдикалыков",
+  "slug": "abdikalykov"
+ },
+ "абжаппаров": {
+  "first": "2026-12-15",
+  "forms": {
+   "Абжаппаров": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Абжаппаров",
+  "slug": "abzhapparov"
+ },
+ "абиш кекилбайул": {
+  "first": "2026-12-14",
+  "forms": {
+   "Абиш Кекилбайулы": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Абиш Кекилбайулы",
+  "slug": "abish-kekilbayuly"
+ },
+ "абыл": {
+  "first": "2026-12-15",
+  "forms": {
+   "Абылай хана": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Абылай хана",
+  "slug": "abylay-hana"
+ },
+ "азербаев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Азербаева": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-15",
+  "name": "Азербаева",
+  "slug": "azerbaeva"
+ },
+ "айгерим1": {
+  "first": "2026-12-14",
+  "forms": {
+   "Айгерим-1": 4
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 4
+  },
+  "last": "2026-12-17",
+  "name": "Айгерим-1",
+  "slug": "aygerim-1"
+ },
+ "айдын": {
+  "first": "2026-12-15",
+  "forms": {
+   "Айдын": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Айдын",
+  "slug": "aydyn"
+ },
+ "айманов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Айманова": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-18",
+  "name": "Айманова",
+  "slug": "aymanova"
+ },
+ "айтек": {
+  "first": "2026-12-17",
+  "forms": {
+   "Айтеке би": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Айтеке би",
+  "slug": "ayteke-bi"
+ },
+ "айтиев": {
+  "first": "2026-12-18",
+  "forms": {
+   "Айтиева": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Айтиева",
+  "slug": "aytieva"
+ },
+ "айш биб": {
+  "first": "2026-12-17",
+  "forms": {
+   "Айша биби": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Айша биби",
+  "slug": "aysha-bibi"
+ },
+ "акжар": {
+  "first": "2026-12-14",
+  "forms": {
+   "Акжар": 16
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 16
+  },
+  "last": "2026-12-18",
+  "name": "Акжар",
+  "slug": "akzhar"
+ },
+ "актангер": {
+  "first": "2026-12-14",
+  "forms": {
+   "Ақтаңгер": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-15",
+  "name": "Ақтаңгер",
+  "slug": "aktanger"
+ },
+ "ал фараб": {
+  "first": "2026-12-14",
+  "forms": {
+   "Аль-Фараби": 1
+  },
+  "kind": "avenue",
+  "kinds": {
+   "avenue": 1
+  },
+  "last": "2026-12-14",
+  "name": "Аль-Фараби",
+  "slug": "al-farabi"
+ },
+ "алакол": {
+  "first": "2026-12-15",
+  "forms": {
+   "Алакол": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Алакол",
+  "slug": "alakol"
+ },
+ "алат": {
+  "first": "2026-12-18",
+  "forms": {
+   "Алатау": 2
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 2
+  },
+  "last": "2026-12-18",
+  "name": "Алатау",
+  "slug": "alatau"
+ },
+ "алгабас": {
+  "first": "2026-12-14",
+  "forms": {
+   "Алгабас": 2
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 2
+  },
+  "last": "2026-12-14",
+  "name": "Алгабас",
+  "slug": "algabas"
+ },
+ "алматинск": {
+  "first": "2026-12-14",
+  "forms": {
+   "Алматинская": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-17",
+  "name": "Алматинская",
+  "slug": "almatinskaya"
+ },
+ "алтын зан": {
+  "first": "2026-12-17",
+  "forms": {
+   "Алтын Зан": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Алтын Зан",
+  "slug": "altyn-zan"
+ },
+ "амангельд": {
+  "first": "2026-12-14",
+  "forms": {
+   "Амангельды": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-18",
+  "name": "Амангельды",
+  "slug": "amangeldy"
+ },
+ "амин омирзаков": {
+  "first": "2026-12-14",
+  "forms": {
+   "Амина Омирзакова": 8
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 8
+  },
+  "last": "2026-12-18",
+  "name": "Амина Омирзакова",
+  "slug": "amina-omirzakova"
+ },
+ "анарах": {
+  "first": "2026-12-15",
+  "forms": {
+   "Анарахай": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Анарахай",
+  "slug": "anarahay"
+ },
+ "апорт": {
+  "first": "2026-12-15",
+  "forms": {
+   "Апорт": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Апорт",
+  "slug": "aport"
+ },
+ "архат": {
+  "first": "2026-12-17",
+  "forms": {
+   "Архат": 4
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 4
+  },
+  "last": "2026-12-18",
+  "name": "Архат",
+  "slug": "arhat"
+ },
+ "ауэзов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Ауэзова": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-18",
+  "name": "Ауэзова",
+  "slug": "auezova"
+ },
+ "ахан серэ": {
+  "first": "2026-12-14",
+  "forms": {
+   "Ахан Серэ": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Ахан Серэ",
+  "slug": "ahan-sere"
+ },
+ "ахметсафин": {
+  "first": "2026-12-15",
+  "forms": {
+   "Ахметсафина": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Ахметсафина",
+  "slug": "ahmetsafina"
+ },
+ "ашимбаев": {
+  "first": "2026-12-17",
+  "forms": {
+   "Ашимбаева": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Ашимбаева",
+  "slug": "ashimbaeva"
+ },
+ "ашимов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Ашимова": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-17",
+  "name": "Ашимова",
+  "slug": "ashimova"
+ },
+ "аширбек сыг": {
+  "first": "2026-12-18",
+  "forms": {
+   "Аширбек Сыгай": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Аширбек Сыгай",
+  "slug": "ashirbek-sygay"
+ },
+ "ашхабадск": {
+  "first": "2026-12-14",
+  "forms": {
+   "Ашхабадская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Ашхабадская",
+  "slug": "ashhabadskaya"
+ },
+ "бабажанов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Бабажанова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Бабажанова",
+  "slug": "babazhanova"
+ },
+ "багланов роз": {
+  "first": "2026-12-14",
+  "forms": {
+   "Розы Баглановой": 5
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 5
+  },
+  "last": "2026-12-17",
+  "name": "Розы Баглановой",
+  "slug": "rozy-baglanovoy"
+ },
+ "базарбаев": {
+  "first": "2026-12-15",
+  "forms": {
+   "Базарбаева": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Базарбаева",
+  "slug": "bazarbaeva"
+ },
+ "баишиев": {
+  "first": "2026-12-17",
+  "forms": {
+   "Баишиева": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Баишиева",
+  "slug": "baishieva"
+ },
+ "байзаков": {
+  "first": "2026-12-14",
+  "forms": {
+   "Байзакова": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Байзакова",
+  "slug": "bayzakova"
+ },
+ "байкальск": {
+  "first": "2026-12-14",
+  "forms": {
+   "Байкальская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Байкальская",
+  "slug": "baykalskaya"
+ },
+ "байсултанов султан": {
+  "first": "2026-12-17",
+  "forms": {
+   "Сұлтан Байсұлтанов": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Сұлтан Байсұлтанов",
+  "slug": "sultan-baysultanov"
+ },
+ "байтел": {
+  "first": "2026-12-14",
+  "forms": {
+   "Байтели": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Байтели",
+  "slug": "bayteli"
+ },
+ "байтор": {
+  "first": "2026-12-15",
+  "forms": {
+   "Байторы": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Байторы",
+  "slug": "baytory"
+ },
+ "байтурсынов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Байтурсынова": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-18",
+  "name": "Байтурсынова",
+  "slug": "baytursynova"
+ },
+ "бакинск": {
+  "first": "2026-12-17",
+  "forms": {
+   "Бакинская": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Бакинская",
+  "slug": "bakinskaya"
+ },
+ "барибаев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Барибаева": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Барибаева",
+  "slug": "baribaeva"
+ },
+ "баршынкент": {
+  "first": "2026-12-14",
+  "forms": {
+   "Баршынкент": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Баршынкент",
+  "slug": "barshynkent"
+ },
+ "батурин": {
+  "first": "2026-12-14",
+  "forms": {
+   "Батурина": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Батурина",
+  "slug": "baturina"
+ },
+ "бегалин": {
+  "first": "2026-12-14",
+  "forms": {
+   "Бегалина": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-18",
+  "name": "Бегалина",
+  "slug": "begalina"
+ },
+ "бекешев": {
+  "first": "2026-12-15",
+  "forms": {
+   "Бекешева": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Бекешева",
+  "slug": "bekesheva"
+ },
+ "белибаев закар": {
+  "first": "2026-12-14",
+  "forms": {
+   "Закария Белибаев": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Закария Белибаев",
+  "slug": "zakariya-belibaev"
+ },
+ "бердибаев": {
+  "first": "2026-12-15",
+  "forms": {
+   "Бердибаева": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Бердибаева",
+  "slug": "berdibaeva"
+ },
+ "берел": {
+  "first": "2026-12-14",
+  "forms": {
+   "Берел": 6
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 6
+  },
+  "last": "2026-12-18",
+  "name": "Берел",
+  "slug": "berel"
+ },
+ "бесагаш": {
+  "first": "2026-12-15",
+  "forms": {
+   "Бесагаш": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Бесагаш",
+  "slug": "besagash"
+ },
+ "бигельдинов талгат": {
+  "first": "2026-12-14",
+  "forms": {
+   "Талгата Бигельдинова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-15",
+  "name": "Талгата Бигельдинова",
+  "slug": "talgata-bigeldinova"
+ },
+ "биембетов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Биембетова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Биембетова",
+  "slug": "biembetova"
+ },
+ "богенб": {
+  "first": "2026-12-14",
+  "forms": {
+   "Богенбай батыра": 5
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 5
+  },
+  "last": "2026-12-18",
+  "name": "Богенбай батыра",
+  "slug": "bogenbay-batyra"
+ },
+ "бораб": {
+  "first": "2026-12-15",
+  "forms": {
+   "Борабай": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Борабай",
+  "slug": "borabay"
+ },
+ "брянск": {
+  "first": "2026-12-15",
+  "forms": {
+   "Брянская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Брянская",
+  "slug": "bryanskaya"
+ },
+ "буров": {
+  "first": "2026-12-15",
+  "forms": {
+   "Буровая": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Буровая",
+  "slug": "burovaya"
+ },
+ "бурундайск": {
+  "first": "2026-12-15",
+  "forms": {
+   "Бурундайская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Бурундайская",
+  "slug": "burundayskaya"
+ },
+ "бухар жир": {
+  "first": "2026-12-14",
+  "forms": {
+   "Бухар Жирау": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Бухар Жирау",
+  "slug": "buhar-zhirau"
+ },
+ "василевског": {
+  "first": "2026-12-15",
+  "forms": {
+   "Василевского": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Василевского",
+  "slug": "vasilevskogo"
+ },
+ "габдуллин": {
+  "first": "2026-12-14",
+  "forms": {
+   "Габдуллина": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Габдуллина",
+  "slug": "gabdullina"
+ },
+ "гагарин": {
+  "first": "2026-12-18",
+  "forms": {
+   "Гагарина": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Гагарина",
+  "slug": "gagarina"
+ },
+ "ганибет": {
+  "first": "2026-12-14",
+  "forms": {
+   "Ғанибет": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Ғанибет",
+  "slug": "ganibet"
+ },
+ "гет иоганн": {
+  "first": "2026-12-18",
+  "forms": {
+   "Гете Иоганна": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Гете Иоганна",
+  "slug": "gete-ioganna"
+ },
+ "глинк": {
+  "first": "2026-12-14",
+  "forms": {
+   "Глинки": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Глинки",
+  "slug": "glinki"
+ },
+ "гогол": {
+  "first": "2026-12-17",
+  "forms": {
+   "Гоголя": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Гоголя",
+  "slug": "gogolya"
+ },
+ "горновосточн": {
+  "first": "2026-12-18",
+  "forms": {
+   "Горновосточная": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Горновосточная",
+  "slug": "gornovostochnaya"
+ },
+ "гроз": {
+  "first": "2026-12-17",
+  "forms": {
+   "Грозы": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Грозы",
+  "slug": "grozy"
+ },
+ "дар": {
+  "first": "2026-12-18",
+  "forms": {
+   "Дария": 2
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 2
+  },
+  "last": "2026-12-18",
+  "name": "Дария",
+  "slug": "dariya"
+ },
+ "даркенбаев нуркайымб": {
+  "first": "2026-12-15",
+  "forms": {
+   "Нуркайымбай Даркенбаев": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Нуркайымбай Даркенбаев",
+  "slug": "nurkayymbay-darkenbaev"
+ },
+ "даулеткер": {
+  "first": "2026-12-15",
+  "forms": {
+   "Даулеткерей": 2,
+   "Даулеткерея": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-18",
+  "name": "Даулеткерей",
+  "slug": "dauletkereya"
+ },
+ "джабаев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Джабаева": 5,
+   "Пер Джабаева": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 7
+  },
+  "last": "2026-12-17",
+  "name": "Джабаева",
+  "slug": "dzhabaeva"
+ },
+ "джамбул": {
+  "first": "2026-12-14",
+  "forms": {
+   "Джамбула": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-15",
+  "name": "Джамбула",
+  "slug": "dzhambula"
+ },
+ "джангельдин": {
+  "first": "2026-12-17",
+  "forms": {
+   "Джангельдина": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Джангельдина",
+  "slug": "dzhangeldina"
+ },
+ "джандосов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Джандосова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Джандосова",
+  "slug": "dzhandosova"
+ },
+ "дзержинског": {
+  "first": "2026-12-17",
+  "forms": {
+   "Дзержинского": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Дзержинского",
+  "slug": "dzerzhinskogo"
+ },
+ "димитров": {
+  "first": "2026-12-18",
+  "forms": {
+   "Димитрова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Димитрова",
+  "slug": "dimitrova"
+ },
+ "досмухамедов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Досмухамедова": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-18",
+  "name": "Досмухамедова",
+  "slug": "dosmuhamedova"
+ },
+ "достык": {
+  "first": "2026-12-14",
+  "forms": {
+   "Достык": 6
+  },
+  "kind": "avenue",
+  "kinds": {
+   "avenue": 6
+  },
+  "last": "2026-12-17",
+  "name": "Достык",
+  "slug": "dostyk"
+ },
+ "дулат": {
+  "first": "2026-12-17",
+  "forms": {
+   "Дулати": 4
+  },
+  "kind": "avenue",
+  "kinds": {
+   "avenue": 4
+  },
+  "last": "2026-12-18",
+  "name": "Дулати",
+  "slug": "dulati"
+ },
+ "думан": {
+  "first": "2026-12-15",
+  "forms": {
+   "Думан": 1
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 1
+  },
+  "last": "2026-12-15",
+  "name": "Думан",
+  "slug": "duman"
+ },
+ "елебеков": {
+  "first": "2026-12-14",
+  "forms": {
+   "Елебекова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Елебекова",
+  "slug": "elebekova"
+ },
+ "енлик кебек": {
+  "first": "2026-12-17",
+  "forms": {
+   "Енлик-Кебек": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Енлик-Кебек",
+  "slug": "enlik-kebek"
+ },
+ "енликгул": {
+  "first": "2026-12-15",
+  "forms": {
+   "Еңлікгүл": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Еңлікгүл",
+  "slug": "enlikgul"
+ },
+ "ер тостик": {
+  "first": "2026-12-18",
+  "forms": {
+   "Ер Төстік": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Ер Төстік",
+  "slug": "er-tostik"
+ },
+ "есенберлин": {
+  "first": "2026-12-15",
+  "forms": {
+   "Есенберлина": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Есенберлина",
+  "slug": "esenberlina"
+ },
+ "есенжанов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Есенжанова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Есенжанова",
+  "slug": "esenzhanova"
+ },
+ "жан курылыс": {
+  "first": "2026-12-14",
+  "forms": {
+   "Жаңа құрылыс": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Жаңа құрылыс",
+  "slug": "zhana-kurylys"
+ },
+ "жанибек кер": {
+  "first": "2026-12-14",
+  "forms": {
+   "Керей-Жәнібек хандар": 5
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 5
+  },
+  "last": "2026-12-18",
+  "name": "Керей-Жәнібек хандар",
+  "slug": "kerey-zhanibek-handar"
+ },
+ "жансугуров": {
+  "first": "2026-12-15",
+  "forms": {
+   "Жансугурова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Жансугурова",
+  "slug": "zhansugurova"
+ },
+ "жасыб": {
+  "first": "2026-12-15",
+  "forms": {
+   "Жасыбай": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Жасыбай",
+  "slug": "zhasybay"
+ },
+ "желтоксан": {
+  "first": "2026-12-14",
+  "forms": {
+   "Желтоксан": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-15",
+  "name": "Желтоксан",
+  "slug": "zheltoksan"
+ },
+ "жемчужн": {
+  "first": "2026-12-15",
+  "forms": {
+   "Жемчужная": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Жемчужная",
+  "slug": "zhemchuzhnaya"
+ },
+ "жорг кар": {
+  "first": "2026-12-14",
+  "forms": {
+   "Кара Жорга": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Кара Жорга",
+  "slug": "kara-zhorga"
+ },
+ "жургенов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Жургенова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Жургенова",
+  "slug": "zhurgenova"
+ },
+ "западн": {
+  "first": "2026-12-17",
+  "forms": {
+   "Западная": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Западная",
+  "slug": "zapadnaya"
+ },
+ "зенков": {
+  "first": "2026-12-15",
+  "forms": {
+   "Зенкова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Зенкова",
+  "slug": "zenkova"
+ },
+ "иван щеголихин": {
+  "first": "2026-12-14",
+  "forms": {
+   "Иван Щеголихин": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-18",
+  "name": "Иван Щеголихин",
+  "slug": "ivan-schegolihin"
+ },
+ "изгилик": {
+  "first": "2026-12-15",
+  "forms": {
+   "Ізгілік": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Ізгілік",
+  "slug": "izgilik"
+ },
+ "исаев": {
+  "first": "2026-12-15",
+  "forms": {
+   "Исаева": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Исаева",
+  "slug": "isaeva"
+ },
+ "кабанб": {
+  "first": "2026-12-14",
+  "forms": {
+   "Кабанбай": 2,
+   "Кабанбай батыра": 5
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 7
+  },
+  "last": "2026-12-17",
+  "name": "Кабанбай батыра",
+  "slug": "kabanbay-batyra"
+ },
+ "кабилов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Кабилова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Кабилова",
+  "slug": "kabilova"
+ },
+ "кадыр мырзалиев": {
+  "first": "2026-12-15",
+  "forms": {
+   "Кадыр Мырзалиев": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Кадыр Мырзалиев",
+  "slug": "kadyr-myrzaliev"
+ },
+ "казыбек": {
+  "first": "2026-12-17",
+  "forms": {
+   "Казыбек би": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Казыбек би",
+  "slug": "kazybek-bi"
+ },
+ "калкаман2": {
+  "first": "2026-12-14",
+  "forms": {
+   "Калкаман-2": 1
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 1
+  },
+  "last": "2026-12-14",
+  "name": "Калкаман-2",
+  "slug": "kalkaman-2"
+ },
+ "каменист": {
+  "first": "2026-12-14",
+  "forms": {
+   "Каменистая": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Каменистая",
+  "slug": "kamenistaya"
+ },
+ "каменогорск уст": {
+  "first": "2026-12-14",
+  "forms": {
+   "Усть-Каменогорская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Усть-Каменогорская",
+  "slug": "ust-kamenogorskaya"
+ },
+ "карагайл": {
+  "first": "2026-12-14",
+  "forms": {
+   "Карагайлы": 8
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 8
+  },
+  "last": "2026-12-18",
+  "name": "Карагайлы",
+  "slug": "karagayly"
+ },
+ "карас": {
+  "first": "2026-12-14",
+  "forms": {
+   "Карасай батыра": 8
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 8
+  },
+  "last": "2026-12-18",
+  "name": "Карасай батыра",
+  "slug": "karasay-batyra"
+ },
+ "келес": {
+  "first": "2026-12-15",
+  "forms": {
+   "Келес": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Келес",
+  "slug": "keles"
+ },
+ "кененбаев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Кененбаев": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Кененбаев",
+  "slug": "kenenbaev"
+ },
+ "клочков": {
+  "first": "2026-12-15",
+  "forms": {
+   "Клочкова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Клочкова",
+  "slug": "klochkova"
+ },
+ "кобд": {
+  "first": "2026-12-15",
+  "forms": {
+   "Кобда": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Кобда",
+  "slug": "kobda"
+ },
+ "кожамьяров": {
+  "first": "2026-12-15",
+  "forms": {
+   "Кожамьярова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Кожамьярова",
+  "slug": "kozhamyarova"
+ },
+ "кок тоб": {
+  "first": "2026-12-14",
+  "forms": {
+   "Кок-Тобе": 5
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 5
+  },
+  "last": "2026-12-17",
+  "name": "Кок-Тобе",
+  "slug": "kok-tobe"
+ },
+ "кок тюб": {
+  "first": "2026-12-14",
+  "forms": {
+   "Кок-Тюбе": 2
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 2
+  },
+  "last": "2026-12-15",
+  "name": "Кок-Тюбе",
+  "slug": "kok-tyube"
+ },
+ "коккинак": {
+  "first": "2026-12-18",
+  "forms": {
+   "Коккинаки": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Коккинаки",
+  "slug": "kokkinaki"
+ },
+ "кольцов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Кольцова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Кольцова",
+  "slug": "koltsova"
+ },
+ "коркыт": {
+  "first": "2026-12-15",
+  "forms": {
+   "Коркыт": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Коркыт",
+  "slug": "korkyt"
+ },
+ "корсаков римског": {
+  "first": "2026-12-14",
+  "forms": {
+   "Римского-Корсакова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Римского-Корсакова",
+  "slug": "rimskogo-korsakova"
+ },
+ "космодемьянск": {
+  "first": "2026-12-14",
+  "forms": {
+   "Космодемьянская": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-15",
+  "name": "Космодемьянская",
+  "slug": "kosmodemyanskaya"
+ },
+ "космонавтов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Космонавтов": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-15",
+  "name": "Космонавтов",
+  "slug": "kosmonavtov"
+ },
+ "кудайберген султанбаев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Кудайберген Султанбаев": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Кудайберген Султанбаев",
+  "slug": "kudaybergen-sultanbaev"
+ },
+ "куйбышев": {
+  "first": "2026-12-17",
+  "forms": {
+   "Куйбышева": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Куйбышева",
+  "slug": "kuybysheva"
+ },
+ "кулымбетов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Кулымбетова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Кулымбетова",
+  "slug": "kulymbetova"
+ },
+ "курмангаз": {
+  "first": "2026-12-18",
+  "forms": {
+   "Курмангазы": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Курмангазы",
+  "slug": "kurmangazy"
+ },
+ "лашын": {
+  "first": "2026-12-14",
+  "forms": {
+   "Лашын": 6
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 6
+  },
+  "last": "2026-12-18",
+  "name": "Лашын",
+  "slug": "lashyn"
+ },
+ "лесков": {
+  "first": "2026-12-14",
+  "forms": {
+   "Лескова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Лескова",
+  "slug": "leskova"
+ },
+ "лиманов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Лиманова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Лиманова",
+  "slug": "limanova"
+ },
+ "луганског": {
+  "first": "2026-12-14",
+  "forms": {
+   "Луганского": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-18",
+  "name": "Луганского",
+  "slug": "luganskogo"
+ },
+ "лугов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Луговая": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Луговая",
+  "slug": "lugovaya"
+ },
+ "макаренк": {
+  "first": "2026-12-17",
+  "forms": {
+   "Макаренко": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Макаренко",
+  "slug": "makarenko"
+ },
+ "манас": {
+  "first": "2026-12-15",
+  "forms": {
+   "Манаса": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Манаса",
+  "slug": "manasa"
+ },
+ "манат": {
+  "first": "2026-12-17",
+  "forms": {
+   "Манат": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Манат",
+  "slug": "manat"
+ },
+ "марков": {
+  "first": "2026-12-14",
+  "forms": {
+   "Маркова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Маркова",
+  "slug": "markova"
+ },
+ "масанч": {
+  "first": "2026-12-18",
+  "forms": {
+   "Масанчи": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Масанчи",
+  "slug": "masanchi"
+ },
+ "мауленов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Мауленова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Мауленова",
+  "slug": "maulenova"
+ },
+ "мирзоян": {
+  "first": "2026-12-15",
+  "forms": {
+   "Мирзояна": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Мирзояна",
+  "slug": "mirzoyana"
+ },
+ "мицкевич": {
+  "first": "2026-12-14",
+  "forms": {
+   "Мицкевича": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Мицкевича",
+  "slug": "mitskevicha"
+ },
+ "мостов": {
+  "first": "2026-12-18",
+  "forms": {
+   "Мостовая": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Мостовая",
+  "slug": "mostovaya"
+ },
+ "муканов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Муканова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Муканова",
+  "slug": "mukanova"
+ },
+ "мурманск": {
+  "first": "2026-12-17",
+  "forms": {
+   "Мурманская": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Мурманская",
+  "slug": "murmanskaya"
+ },
+ "мынбаев": {
+  "first": "2026-12-18",
+  "forms": {
+   "Мынбаева": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-18",
+  "name": "Мынбаева",
+  "slug": "mynbaeva"
+ },
+ "наб": {
+  "first": "2026-12-14",
+  "forms": {
+   "Наби": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-17",
+  "name": "Наби",
+  "slug": "nabi"
+ },
+ "набережн": {
+  "first": "2026-12-14",
+  "forms": {
+   "Набережная": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-17",
+  "name": "Набережная",
+  "slug": "naberezhnaya"
+ },
+ "назарбаев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Назарбаева": 1
+  },
+  "kind": "avenue",
+  "kinds": {
+   "avenue": 1
+  },
+  "last": "2026-12-14",
+  "name": "Назарбаева",
+  "slug": "nazarbaeva"
+ },
+ "найманб": {
+  "first": "2026-12-17",
+  "forms": {
+   "Найманбай батыр": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Найманбай батыр",
+  "slug": "naymanbay-batyr"
+ },
+ "наурызб": {
+  "first": "2026-12-14",
+  "forms": {
+   "Наурызбай батыра": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Наурызбай батыра",
+  "slug": "nauryzbay-batyra"
+ },
+ "новосибирск": {
+  "first": "2026-12-17",
+  "forms": {
+   "Новосибирская": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Новосибирская",
+  "slug": "novosibirskaya"
+ },
+ "нур": {
+  "first": "2026-12-15",
+  "forms": {
+   "Нура": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Нура",
+  "slug": "nura"
+ },
+ "нургал рымгал": {
+  "first": "2026-12-14",
+  "forms": {
+   "Рымгали Нургали": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Рымгали Нургали",
+  "slug": "rymgali-nurgali"
+ },
+ "нурмагамбетов сагадат": {
+  "first": "2026-12-15",
+  "forms": {
+   "Сагадат Нурмагамбетов": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Сагадат Нурмагамбетов",
+  "slug": "sagadat-nurmagambetov"
+ },
+ "нурмаков": {
+  "first": "2026-12-15",
+  "forms": {
+   "Нурмакова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Нурмакова",
+  "slug": "nurmakova"
+ },
+ "нусупбеков": {
+  "first": "2026-12-17",
+  "forms": {
+   "Нусупбекова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Нусупбекова",
+  "slug": "nusupbekova"
+ },
+ "огородн": {
+  "first": "2026-12-14",
+  "forms": {
+   "Огородная": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Огородная",
+  "slug": "ogorodnaya"
+ },
+ "омаров": {
+  "first": "2026-12-14",
+  "forms": {
+   "Омарова": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-18",
+  "name": "Омарова",
+  "slug": "omarova"
+ },
+ "онгарсынов фариз": {
+  "first": "2026-12-14",
+  "forms": {
+   "Фариза Онгарсынова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Фариза Онгарсынова",
+  "slug": "fariza-ongarsynova"
+ },
+ "оракт": {
+  "first": "2026-12-14",
+  "forms": {
+   "Оракты батыр": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Оракты батыр",
+  "slug": "orakty-batyr"
+ },
+ "орджоникидз": {
+  "first": "2026-12-17",
+  "forms": {
+   "Орджоникидзе": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-18",
+  "name": "Орджоникидзе",
+  "slug": "ordzhonikidze"
+ },
+ "оренбургск": {
+  "first": "2026-12-15",
+  "forms": {
+   "Оренбургская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Оренбургская",
+  "slug": "orenburgskaya"
+ },
+ "орманов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Орманова": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Орманова",
+  "slug": "ormanova"
+ },
+ "паладинн": {
+  "first": "2026-12-15",
+  "forms": {
+   "Паладинна": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Паладинна",
+  "slug": "paladinna"
+ },
+ "панфилов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Панфилова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Панфилова",
+  "slug": "panfilova"
+ },
+ "погодин": {
+  "first": "2026-12-17",
+  "forms": {
+   "Погодина": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Погодина",
+  "slug": "pogodina"
+ },
+ "помяловског": {
+  "first": "2026-12-15",
+  "forms": {
+   "Помяловского": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Помяловского",
+  "slug": "pomyalovskogo"
+ },
+ "портартурск": {
+  "first": "2026-12-15",
+  "forms": {
+   "Портартурская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Портартурская",
+  "slug": "portarturskaya"
+ },
+ "потанин": {
+  "first": "2026-12-17",
+  "forms": {
+   "Потанина": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Потанина",
+  "slug": "potanina"
+ },
+ "радлов": {
+  "first": "2026-12-18",
+  "forms": {
+   "Радлова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Радлова",
+  "slug": "radlova"
+ },
+ "райымбек": {
+  "first": "2026-12-14",
+  "forms": {
+   "Райымбек": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Райымбек",
+  "slug": "rayymbek"
+ },
+ "розыбакиев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Розыбакиева": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Розыбакиева",
+  "slug": "rozybakieva"
+ },
+ "рубинштейн": {
+  "first": "2026-12-14",
+  "forms": {
+   "Рубинштейна": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Рубинштейна",
+  "slug": "rubinshteyna"
+ },
+ "рыскулов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Рыскулова": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "avenue": 2,
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Рыскулова",
+  "slug": "ryskulova"
+ },
+ "сабденов": {
+  "first": "2026-12-18",
+  "forms": {
+   "Сабденова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Сабденова",
+  "slug": "sabdenova"
+ },
+ "садвакасов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Садвакасова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Садвакасова",
+  "slug": "sadvakasova"
+ },
+ "самал": {
+  "first": "2026-12-15",
+  "forms": {
+   "Самал": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Самал",
+  "slug": "samal"
+ },
+ "сатпаев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Сатпаева": 6
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 6
+  },
+  "last": "2026-12-18",
+  "name": "Сатпаева",
+  "slug": "satpaeva"
+ },
+ "свердлов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Свердлова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Свердлова",
+  "slug": "sverdlova"
+ },
+ "станкевич": {
+  "first": "2026-12-14",
+  "forms": {
+   "Станкевича": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Станкевича",
+  "slug": "stankevicha"
+ },
+ "староэлеватоск": {
+  "first": "2026-12-17",
+  "forms": {
+   "Староэлеватоская": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Староэлеватоская",
+  "slug": "staroelevatoskaya"
+ },
+ "суйинб": {
+  "first": "2026-12-15",
+  "forms": {
+   "Суйінбай": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Суйінбай",
+  "slug": "suyinbay"
+ },
+ "суюнб": {
+  "first": "2026-12-18",
+  "forms": {
+   "Суюнбая": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Суюнбая",
+  "slug": "suyunbaya"
+ },
+ "сырмак": {
+  "first": "2026-12-14",
+  "forms": {
+   "Сырмақ": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Сырмақ",
+  "slug": "syrmak"
+ },
+ "тажбенов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Тажбенова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Тажбенова",
+  "slug": "tazhbenova"
+ },
+ "тажиев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Тажиева": 6
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 6
+  },
+  "last": "2026-12-18",
+  "name": "Тажиева",
+  "slug": "tazhieva"
+ },
+ "талжанов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Талжанова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Талжанова",
+  "slug": "talzhanova"
+ },
+ "таллинск": {
+  "first": "2026-12-15",
+  "forms": {
+   "Таллинская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Таллинская",
+  "slug": "tallinskaya"
+ },
+ "тарасов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Тарасова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Тарасова",
+  "slug": "tarasova"
+ },
+ "таргап": {
+  "first": "2026-12-17",
+  "forms": {
+   "Таргап": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Таргап",
+  "slug": "targap"
+ },
+ "таттимбет": {
+  "first": "2026-12-14",
+  "forms": {
+   "Таттимбета": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Таттимбета",
+  "slug": "tattimbeta"
+ },
+ "таусамал": {
+  "first": "2026-12-15",
+  "forms": {
+   "Таусамалы": 3
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 3
+  },
+  "last": "2026-12-17",
+  "name": "Таусамалы",
+  "slug": "tausamaly"
+ },
+ "таштитов": {
+  "first": "2026-12-17",
+  "forms": {
+   "Таштитова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Таштитова",
+  "slug": "tashtitova"
+ },
+ "тлендиев": {
+  "first": "2026-12-15",
+  "forms": {
+   "Тлендиева": 3
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 3
+  },
+  "last": "2026-12-17",
+  "name": "Тлендиева",
+  "slug": "tlendieva"
+ },
+ "тол": {
+  "first": "2026-12-14",
+  "forms": {
+   "Толе би": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Толе би",
+  "slug": "tole-bi"
+ },
+ "тулебаев": {
+  "first": "2026-12-14",
+  "forms": {
+   "Тулебаева": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Тулебаева",
+  "slug": "tulebaeva"
+ },
+ "ужгородск": {
+  "first": "2026-12-14",
+  "forms": {
+   "Ужгородская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Ужгородская",
+  "slug": "uzhgorodskaya"
+ },
+ "улагат": {
+  "first": "2026-12-14",
+  "forms": {
+   "Улагат": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Улагат",
+  "slug": "ulagat"
+ },
+ "улмайбород": {
+  "first": "2026-12-14",
+  "forms": {
+   "УлМайбороды": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "УлМайбороды",
+  "slug": "ulmayborody"
+ },
+ "улпан": {
+  "first": "2026-12-15",
+  "forms": {
+   "Улпан": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Улпан",
+  "slug": "ulpan"
+ },
+ "улыт": {
+  "first": "2026-12-15",
+  "forms": {
+   "Улытау": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Улытау",
+  "slug": "ulytau"
+ },
+ "утеген": {
+  "first": "2026-12-14",
+  "forms": {
+   "Утеген батыра": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Утеген батыра",
+  "slug": "utegen-batyra"
+ },
+ "фурманов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Фурманова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Фурманова",
+  "slug": "furmanova"
+ },
+ "халиуллин": {
+  "first": "2026-12-17",
+  "forms": {
+   "Халиуллина": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Халиуллина",
+  "slug": "haliullina"
+ },
+ "хмельницког": {
+  "first": "2026-12-17",
+  "forms": {
+   "Хмельницкого": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Хмельницкого",
+  "slug": "hmelnitskogo"
+ },
+ "центральн": {
+  "first": "2026-12-17",
+  "forms": {
+   "Центральная": 4
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 4
+  },
+  "last": "2026-12-18",
+  "name": "Центральная",
+  "slug": "tsentralnaya"
+ },
+ "чигорин": {
+  "first": "2026-12-15",
+  "forms": {
+   "Чигорина": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Чигорина",
+  "slug": "chigorina"
+ },
+ "чимкентск": {
+  "first": "2026-12-14",
+  "forms": {
+   "Чимкентская": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Чимкентская",
+  "slug": "chimkentskaya"
+ },
+ "чкалов": {
+  "first": "2026-12-14",
+  "forms": {
+   "Чкалова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Чкалова",
+  "slug": "chkalova"
+ },
+ "шакарим": {
+  "first": "2026-12-17",
+  "forms": {
+   "Шакарима": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Шакарима",
+  "slug": "shakarima"
+ },
+ "шарипов": {
+  "first": "2026-12-18",
+  "forms": {
+   "Шарипова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Шарипова",
+  "slug": "sharipova"
+ },
+ "шевченк": {
+  "first": "2026-12-14",
+  "forms": {
+   "Шевченко": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-14",
+  "name": "Шевченко",
+  "slug": "shevchenko"
+ },
+ "шугыл": {
+  "first": "2026-12-17",
+  "forms": {
+   "Шугыла": 4
+  },
+  "kind": "district",
+  "kinds": {
+   "district": 4
+  },
+  "last": "2026-12-18",
+  "name": "Шугыла",
+  "slug": "shugyla"
+ },
+ "шухов": {
+  "first": "2026-12-15",
+  "forms": {
+   "Шухова": 1
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 1
+  },
+  "last": "2026-12-15",
+  "name": "Шухова",
+  "slug": "shuhova"
+ },
+ "щелков": {
+  "first": "2026-12-18",
+  "forms": {
+   "Щелкова": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-18",
+  "name": "Щелкова",
+  "slug": "schelkova"
+ },
+ "щучинск": {
+  "first": "2026-12-17",
+  "forms": {
+   "Щучинская": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Щучинская",
+  "slug": "schuchinskaya"
+ },
+ "энергетическ": {
+  "first": "2026-12-17",
+  "forms": {
+   "Энергетическая": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Энергетическая",
+  "slug": "energeticheskaya"
+ },
+ "юбилейн": {
+  "first": "2026-12-14",
+  "forms": {
+   "Юбилейный": 3
+  },
+  "kind": "village",
+  "kinds": {
+   "village": 3
+  },
+  "last": "2026-12-18",
+  "name": "Юбилейный",
+  "slug": "yubileynyy"
+ },
+ "янушкевич": {
+  "first": "2026-12-17",
+  "forms": {
+   "Янушкевича": 2
+  },
+  "kind": "street",
+  "kinds": {
+   "street": 2
+  },
+  "last": "2026-12-17",
+  "name": "Янушкевича",
+  "slug": "yanushkevicha"
+ }
+}

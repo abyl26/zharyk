@@ -2,3 +2,5 @@
 *.db
 __pycache__/
 tarif/
+site/street/
+site/streets/

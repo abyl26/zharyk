@@ -9,7 +9,7 @@ on:
     branches: [main]
 
 permissions:
-  contents: read
+  contents: write  # сохранить список улиц (data/streets.json)
   pages: write
   id-token: write
 
@@ -30,6 +30,13 @@ jobs:
       - name: Скачать график АЖК
         # если сайт АЖК недоступен, публикуем последний график из репозитория
         run: python build_site.py || echo "::warning::График не обновлён, остаётся прежний"
+      - name: Сохранить список улиц
+        # новые улицы остаются в репозитории, чтобы их страницы не пропадали
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/streets.json
+          git diff --cached --quiet || { git commit -m "Список улиц" && git push; } || echo "::warning::Список улиц не сохранён"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
