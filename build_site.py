@@ -77,14 +77,15 @@ def update_registry(reg: dict, outages: list[azhk.Outage]) -> dict:
             if not k:
                 continue
             e = reg.setdefault(k, {"forms": {}, "kinds": {}, "first": day, "last": day})
-            e["forms"][name] = e["forms"].get(name, 0) + 1
-            e["kinds"][kind] = e["kinds"].get(kind, 0) + 1
+            # без счётчиков: повторная сборка с тем же графиком не меняет файл
+            e["forms"][name] = 1
+            e["kinds"][kind] = 1
             e["first"], e["last"] = min(e["first"], day), max(e["last"], day)
     used = {e["slug"] for e in reg.values() if "slug" in e}
     for k in sorted(reg):
         e = reg[k]
-        e["name"] = max(e["forms"], key=lambda f: (e["forms"][f], len(f), f))
-        e["kind"] = max(e["kinds"], key=lambda f: (e["kinds"][f], f))
+        e["name"] = max(e["forms"], key=lambda f: (len(f), f))  # полное написание: «Кабанбай батыра»
+        e["kind"] = min(e["kinds"], key=["avenue", "district", "village", "street"].index)
         if "slug" not in e:  # адрес страницы не меняется, даже если название потом пишут иначе
             base = slug = streets.slug(e["name"])
             n = 2
